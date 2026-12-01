@@ -1,11 +1,11 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Afzal%20Manihar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20%7C%20GenAI%20Application%20Developer&descAlignY=55&descSize=20" width="100%"/>
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+AI+Agents+and+GenAI+Applications;LangGraph+%7C+LangChain+%7C+LLMs;RAG+%7C+MCP+%7C+Human-in-the-Loop;Python+%7C+FastAPI+%7C+Streamlit;Turning+AI+Ideas+Into+Working+Applications" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+AI+Agents+and+GenAI+Applications;LangGraph+%7C+LangChain+%7C+LLMs;RAG+%7C+Hybrid+Search+%7C+Evaluation;Python+%7C+FastAPI+%7C+Qdrant;Turning+AI+Ideas+Into+Working+Applications" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
@@ -17,11 +17,20 @@
 
 <br/><br/>
 
-<a href="https://github.com/AfzalManihar/lumina-ai-tutor">
-<img src="https://img.shields.io/badge/Featured%20Project-Lumina%20Tutor-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/AfzalManihar/Priorly-AI-Patent-Search">
+<img src="https://img.shields.io/badge/Featured%20Project-Priorly%20Patent%20Search-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://lumina-ai-tutor-b5229.containers.snapdeploy.app/app">
-<img src="https://img.shields.io/badge/Live%20Demo-Try%20Lumina%20Tutor-16A34A?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<a href="https://priorly-ai-patent-search.vercel.app/wake.html">
+<img src="https://img.shields.io/badge/Live%20Demo-Try%20Priorly-16A34A?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/AfzalManihar/lumina-ai-tutor">
+<img src="https://img.shields.io/badge/Featured%20Project-Lumina%20AI%20Tutor-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://lumina-ai-tutor-b5229.containers.snapdeploy.app/">
+<img src="https://img.shields.io/badge/Live%20Demo-Try%20Lumina%20Tutor-16A34A?style=for-the-badge&logo=react&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -52,16 +61,17 @@
 
 Hi, I'm **Afzal Manihar**, a developer interested in building practical AI applications using Generative AI, Large Language Models, and Agentic AI.
 
-I enjoy turning AI concepts into working applications, from adaptive tutoring systems and multi-agent workflows to retrieval-based applications and AI-powered tools.
+I enjoy turning AI concepts into working applications, from adaptive tutoring systems and multi-agent workflows to retrieval systems that are measured honestly instead of just demoed.
 
-My focus is on developing systems that go beyond generating text by incorporating tool usage, structured workflows, evaluation, and human oversight.
+My focus is on developing systems that go beyond generating text by incorporating tool usage, structured workflows, evaluation, guardrails, and human oversight.
 
 ### 🔭 Areas of Interest
 
 - 🤖 Agentic AI and multi-agent systems
 - 🧠 Large Language Models and GenAI applications
 - 🔗 LangChain and LangGraph
-- 📚 Retrieval-Augmented Generation (RAG)
+- 📚 Retrieval-Augmented Generation (RAG) and hybrid search
+- 📏 Retrieval evaluation and LLM observability
 - 🔌 Model Context Protocol (MCP)
 - 🎓 Adaptive AI tutoring and instructional design
 - 🚀 AI application development and deployment
@@ -78,46 +88,98 @@ My focus is on developing systems that go beyond generating text by incorporatin
 ## 🟣 Featured Projects
 
 <details>
-<summary><b>🎓 Lumina Tutor — Adaptive Instructional Design · Gagne × Merrill · LangGraph</b></summary>
+<summary><b>🔬 Priorly: AI Patent Prior-Art Search · Hybrid Retrieval · Honest Evaluation</b></summary>
 
 <br/>
 
-An AI-powered instructional design and tutoring system that creates structured learning experiences and adapts its teaching approach when learners struggle.
+An explainable patent search engine that breaks a patent claim into technical elements, searches with both keywords and semantic meaning, fuses and reranks the candidates, and shows matching passages with claim-element coverage.
 
-The project combines **Gagné's Nine Events of Instruction** and **Merrill's First Principles of Instruction** to guide lesson design and practice.
+What makes it different: **every stage is measured against examiner citations, with leakage controls and confidence intervals.** The honest finding is that adding a cross-encoder reranker did not measurably improve retrieval, and the project reports that instead of hiding it.
 
 <div align="center">
 
 | Aspect | Details |
 |---|---|
-| **Stack** | Python, Streamlit, LangGraph, Groq, Pydantic, HTML/CSS/JavaScript |
-| **Instructional Design** | Gagné × Merrill |
-| **AI Workflows** | Lesson generation, simulated student evaluation, iterative content improvement |
-| **Adaptive Learning** | Error tracking, alternative teaching strategies, learner signals |
-| **Quality Checks** | Pacing validation, assessment checks, content repair loop |
-| **Human-in-the-Loop** | Structured teacher handoff when learners repeatedly struggle |
-| **Repository** | [View on GitHub](https://github.com/AfzalManihar/lumina-ai-tutor) |
-| **Live Demo** | [Try Lumina Tutor](https://lumina-ai-tutor-b5229.containers.snapdeploy.app/app) |
+| **Stack** | Python, FastAPI, Qdrant, BGE embeddings and reranker, BM25, Groq, SQLite, Pydantic, Docker, Pytest, GitHub Actions |
+| **Retrieval Pipeline** | Claim decomposition → HyDE → BM25 + dense retrieval → Reciprocal Rank Fusion → cross-encoder reranking |
+| **Explainability** | Passage highlighting, claim-element coverage, ranking trace, AI explanations |
+| **Evaluation** | Recall@10, Precision@10, MRR, bootstrap 95% CIs on DEV and TEST splits; leakage controls |
+| **Corpus** | 5,803 patents, about 124,000 chunks |
+| **Guardrails** | Prompt-injection screening, output checks, token accounting, daily token limit |
+| **Exports** | PDF reports and CSV |
+| **Mentor** | Built under the guidance of Kartik Gupta Sir |
+| **Repository** | [View on GitHub](https://github.com/AfzalManihar/Priorly-AI-Patent-Search) |
+| **Live Demo** | [Try Priorly](https://priorly-ai-patent-search.vercel.app/wake.html) (first load can take 2 to 3 minutes) |
 
 </div>
 
-**How it works:** The lesson-building workflow creates and checks learning content, while the tutoring workflow tracks exercise attempts and learner difficulties. When repeated attempts fail, the system can generate a structured handoff packet with error patterns and suggested next steps.
+**Measured result:** Recall@10 landed around 0.10 to 0.15 across stages, and all confidence intervals overlap, so no stage is measurably better on this corpus.
 
-**Key features:**
-
-- Structured lesson and exercise design
-- Simulated student testing
-- Adaptive teaching strategies
-- Attempt and error tracking
-- Teacher handoff and revisit scheduling
-- Metrics and engine trace views
-
-**What I learned:** Designing AI workflows that combine generation, evaluation, iterative improvement, adaptive teaching, and human oversight.
+**What I learned:** A pipeline that looks good in a demo can still fail a proper measurement. Building the evaluation harness mattered more than adding another model.
 
 </details>
 
 <details>
-<summary><b>✈️ TripMate AI — Multi-Agent Travel Planner</b></summary>
+<summary><b>🎓 Lumina AI Tutor: Adaptive Teaching · Gagne × Merrill · LangGraph</b></summary>
+
+<br/>
+
+A full-stack adaptive AI tutor that changes its approach when a learner struggles, instead of repeating the same explanation.
+
+It combines **Gagné's Nine Events of Instruction** and **Merrill's First Principles of Instruction** to guide lesson design and practice.
+
+<div align="center">
+
+| Aspect | Details |
+|---|---|
+| **Stack** | LangGraph, Groq, FastAPI, React + TypeScript, MongoDB, Pinecone, Pydantic, Docker |
+| **Instructional Design** | Gagné × Merrill |
+| **Adaptive Teaching** | 5-level ladder: hint, worked example, backward diagnosis, new representation, human handoff |
+| **Mastery Rule** | Two correct answers on different variants; spaced revision at 1, 3, 7, 14, 30 days |
+| **RAG** | Answers over your own PDFs with filename and page citations |
+| **Guardrails** | Input guardrails, query router, response checks, account-scoped learner memory |
+| **Human-in-the-Loop** | Structured teacher handoff packet when learners repeatedly struggle |
+| **Mentor** | Built under the guidance of Kartik Gupta Sir |
+| **Repository** | [View on GitHub](https://github.com/AfzalManihar/lumina-ai-tutor) |
+| **Live Demo** | [Try Lumina Tutor](https://lumina-ai-tutor-b5229.containers.snapdeploy.app/) (hosted demo uses a built-in sample lesson) |
+
+</div>
+
+**How it works:** The lesson workflow builds and checks learning content, while the tutoring workflow tracks attempts and learner difficulties. When repeated attempts fail, the system generates a handoff packet with error patterns and suggested next steps.
+
+**Key features:**
+
+- Structured lesson and exercise design
+- Adaptive teaching strategies
+- Mastery tracking and spaced revision
+- Teacher handoff and revisit scheduling
+- Evaluation harness for retrieval, citations, groundedness, and prompt-injection handling
+
+**What I learned:** Designing AI workflows that combine generation, evaluation, adaptive teaching, and human oversight.
+
+</details>
+
+<details>
+<summary><b>📚 Agentic AI Learning: 17 Hands-On Notebooks</b></summary>
+
+<br/>
+
+A growing, topic-wise collection of Jupyter notebooks that I use to learn Agentic AI step by step, from tools and LangGraph to tracing, observability, and evaluation.
+
+<div align="center">
+
+| Aspect | Details |
+|---|---|
+| **Format** | 17 topic notebooks with a learning path, one-click Colab badges |
+| **Topics** | Tools, LangGraph, RAG, memory, guardrails, tracing, observability, evals |
+| **Repository** | [View on GitHub](https://github.com/AfzalManihar/Agentic-AI-Learning) |
+
+</div>
+
+</details>
+
+<details>
+<summary><b>✈️ TripMate AI: Multi-Agent Travel Planner</b></summary>
 
 <br/>
 
@@ -151,7 +213,7 @@ A multi-agent travel planning application that coordinates specialized agents an
 </details>
 
 <details>
-<summary><b>📄 ATS Resume Analyzer — Google Gemini</b></summary>
+<summary><b>📄 ATS Resume Analyzer: Google Gemini</b></summary>
 
 <br/>
 
@@ -231,7 +293,7 @@ A data analysis project exploring sales trends, top-performing products, and cus
 ### Languages and Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,mysql,mongodb,postgres&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,mysql,mongodb,postgres,react,ts&theme=dark"/>
 </p>
 
 ### AI, GenAI and Agent Development
@@ -243,6 +305,16 @@ A data analysis project exploring sales trends, top-performing products, and cus
 <img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MCP-5B21B6?style=for-the-badge"/>
+</p>
+
+### Retrieval and Search
+
+<p>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pinecone-1C1C1C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BGE%20Embeddings-6C47A6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BM25%20%2B%20RRF-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cross--Encoder%20Reranking-7C3AED?style=for-the-badge"/>
 </p>
 
 ### Machine Learning and Data Analysis
@@ -261,8 +333,12 @@ A data analysis project exploring sales trends, top-performing products, and cus
 <p>
 <img src="https://skillicons.dev/icons?i=fastapi,git,github,vscode,docker&theme=dark"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
 <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangSmith-6D28D9?style=flat-square"/>
 </p>
 
@@ -285,21 +361,22 @@ Current learning areas include Python, data analysis, SQL, machine learning, NLP
 
 ## 🟣 Courses and Certifications
 
-- **Python for Data Science** — IBM
-- **SQL** — HackerRank
-- **GenAI for Data Analytics** — WsCubeTech
-- **100 Days of Machine Learning** — CampusX
-- **Python Programming Internship** — YBI Foundation
+- **Python for Data Science**, IBM
+- **SQL**, HackerRank
+- **GenAI for Data Analytics**, WsCubeTech
+- **100 Days of Machine Learning**, CampusX
+- **Python Programming Internship**, YBI Foundation
 
-**Current Program:** Data Science with Generative AI — Physics Wallah (Pursuing)
+**Current Program:** Data Science with Generative AI, Physics Wallah (Pursuing)
 
 ---
 
 ## 🟣 Achievements
 
 - 🏆 **Kaggle Titanic ML Competition:** Reported score of 0.77751 and global rank #4326.
-- 🤖 **AI Application Development:** Built projects covering adaptive tutoring, multi-agent travel planning, and LLM-powered resume analysis.
-- 🚀 **End-to-End Projects:** Worked on applications integrating Python, APIs, AI models, external tools, and deployed interfaces.
+- 🔬 **Honest Evaluation:** Built a patent search engine with leakage-controlled evaluation and reported results with confidence intervals, including the ones that did not favour my own reranker.
+- 🤖 **AI Application Development:** Built projects covering patent retrieval, adaptive tutoring, multi-agent travel planning, and LLM-powered resume analysis.
+- 🚀 **End-to-End Projects:** Worked on applications integrating Python, APIs, AI models, external tools, guardrails, and deployed interfaces.
 
 ---
 
@@ -316,8 +393,6 @@ Current learning areas include Python, data analysis, SQL, machine learning, NLP
 </a>
 
 </div>
-
----
 
 ---
 
@@ -338,16 +413,17 @@ learning:
   - Agentic AI design patterns
   - LangGraph workflows and state management
   - RAG and retrieval evaluation
-  - LLM evaluation and observability
+  - LLM evaluation, tracing and observability
 
 building:
   - Adaptive AI tutoring systems
+  - Explainable hybrid search and retrieval systems
   - Multi-agent applications with tool integrations
-  - Reliable GenAI applications with human oversight
+  - Reliable GenAI applications with guardrails and human oversight
 
 exploring:
   - Model Context Protocol (MCP)
-  - Guardrails and human-in-the-loop workflows
+  - Better rerankers and retrieval quality on larger corpora
   - AI application deployment and monitoring
 
 open_to:
@@ -378,7 +454,7 @@ open_to:
 
 <br/><br/>
 
-*"Building AI systems that do more than answer — they reason, adapt, use tools, and improve."*
+*"Building AI systems that do more than answer. They reason, adapt, use tools, and get measured honestly."*
 
 <br/>
 
